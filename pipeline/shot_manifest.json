@@ -1,0 +1,53 @@
+{
+  "project": "cat-oscar-speech-ai-cinema",
+  "aspect_ratio": "9:16",
+  "total_planned_duration_sec": 20,
+  "separate_outro_music": {
+    "enabled": false,
+    "recommended_style": "Warm orchestral swell or understated jazz piano (optional post-production layer)",
+    "ducking_db_during_dialogue": -12,
+    "fade_out_sec": 1.25
+  },
+  "shots": [
+    {
+      "id": "01",
+      "duration_sec": 5,
+      "transition": "Hard Cut",
+      "speaker": "Cat Actor",
+      "keyframe_ref": "KF_ANCHOR_V2",
+      "reuses_keyframe": true,
+      "embedded_music": false,
+      "status": "generated"
+    },
+    {
+      "id": "02",
+      "duration_sec": 5,
+      "transition": "Hard Cut",
+      "speaker": "Cat Actor",
+      "keyframe_ref": "KF_SHOT_02",
+      "reuses_keyframe": false,
+      "embedded_music": false,
+      "status": "planned"
+    },
+    {
+      "id": "03",
+      "duration_sec": 5,
+      "transition": "Hard Cut",
+      "speaker": "Cat Actor",
+      "keyframe_ref": "KF_SHOT_03",
+      "reuses_keyframe": false,
+      "embedded_music": false,
+      "status": "generated"
+    },
+    {
+      "id": "04",
+      "duration_sec": 5,
+      "transition": "Hard Cut",
+      "speaker": null,
+      "keyframe_ref": "KF_ANCHOR_V2",
+      "reuses_keyframe": true,
+      "embedded_music": false,
+      "status": "generated"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "shots": [
+    {
+      "shot_id": "01",
+      "transition": "Hard Cut",
+      "speaker": "Cat Actor",
+      "dialogue": "I would like to thank the Academy... for finally recognizing true range.",
+      "negative_constraints": [
+        "no subtitles",
+        "no on-screen text",
+        "no captions",
+        "no extra or duplicate characters",
+        "no people in frame",
+        "no background music"
+      ],
+      "prompt": "Medium shot from audience perspective looking up slightly at a distinguished ginger tabby cat actor standing behind a sleek modern brushed-brass and frosted-glass awards show podium on a contemporary stage with glowing vertical golden LED light panels. Strictly one cat only on stage, no extra or duplicate characters, no people in frame. Warm golden spotlight illuminates his face and whiskers. The cat, gracious and dramatic like an A-list actor, looks out toward the audience, pauses briefly as applause fades, and speaks directly into the dual gooseneck microphones with natural lip-sync, saying: \"I would like to thank the Academy... for finally recognizing true range.\" He gives a single dignified nod while keeping the gold Oscar statuette already held firmly in his left paw near his chest and his right paw resting on the podium edge. No subtitles, no on-screen text, no captions. Environmental audio only: dying theater applause, faint microphone hum, clear spoken cat voice, no background music."
+    },
+    {
+      "shot_id": "03",
+      "transition": "Hard Cut",
+      "speaker": "Cat Actor",
+      "dialogue": "And they were right. That is called method acting.",
+      "negative_constraints": [
+        "no subtitles",
+        "no on-screen text",
+        "no captions",
+        "no extra or duplicate characters",
+        "no people in frame",
+        "no background music"
+      ],
+      "prompt": "Tight close-up on the face and shoulders of a distinguished ginger tabby cat actor wearing a black velvet tuxedo and satin bow tie, standing in front of a sleek modern awards show stage backdrop with glowing vertical golden LED light panels. Strictly one cat only, no extra or duplicate characters, no people in frame. Soft golden spotlight illuminates his whiskers and fur, shallow depth of field, with the gleaming gold Oscar statuette visible in the lower-left edge of the frame. The cat, confident and slightly diva-like, blinks slowly with a proud smug smirk and speaks directly into the microphone with natural lip-sync, saying: \"And they were right. That is called method acting.\" No subtitles, no on-screen text, no captions. Environmental audio only: faint audience chuckle and murmur, clear spoken cat voice, quiet theater room tone, no background music."
+    },
+    {
+      "shot_id": "04",
+      "transition": "Hard Cut",
+      "speaker": null,
+      "dialogue": null,
+      "negative_constraints": [
+        "no subtitles",
+        "no on-screen text",
+        "no captions",
+        "no extra or duplicate characters",
+        "no people in frame",
+        "no background music"
+      ],
+      "prompt": "Medium shot from audience perspective looking up slightly at a distinguished ginger tabby cat actor standing behind a sleek modern brushed-brass and frosted-glass awards show podium on a contemporary stage with glowing vertical golden LED light panels. Strictly one cat only on stage, no extra or duplicate characters, no people in frame. Warm golden spotlight brightens dramatically on his face and whiskers. The cat, triumphant and emotional, raises the gleaming gold Oscar statuette slightly higher in his left paw near his shoulder in a proud celebratory salute, smiling warmly toward the cheering audience while his right paw remains resting on the podium edge. No subtitles, no on-screen text, no captions. Environmental audio only: swelling theater applause and cheers, camera shutter clicks, no dialogue, no background music."
+    }
+  ]
+}

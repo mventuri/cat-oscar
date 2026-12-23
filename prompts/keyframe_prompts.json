@@ -1,0 +1,35 @@
+{
+  "aspect_ratio": "9:16",
+  "anchor_image": {
+    "id": "KF_ANCHOR_V2",
+    "replaces": "KF_ANCHOR_V1",
+    "revision_notes": "Shifted camera to audience perspective (removing seats behind podium), modernized backdrop with vertical golden LED panels and frosted-glass/brass podium, set mouth slightly open for speech.",
+    "prompt": "Photorealistic cinematic 35mm film still of a distinguished ginger tabby cat actor standing behind a sleek modern awards show podium made of brushed brass and frosted glass on a contemporary stage. The cat wears a tailored custom black velvet tuxedo with a satin bow tie and crisp white pleated shirt. He holds a gleaming gold Academy Award statuette in his left paw near his chest, with his mouth slightly open as if speaking into the dual modern gooseneck microphones. Behind the cat is a sleek modern awards show stage backdrop with glowing vertical golden LED light panels, architectural geometric curves, and warm ambient stage haze. The camera is positioned from the audience perspective looking up slightly at the stage. Strictly one cat only on stage, no other animals or people in frame. No subtitles, no on-screen text, no captions."
+  },
+  "shots": [
+    {
+      "shot_id": "01",
+      "reuse_keyframe": "KF_ANCHOR_V2",
+      "prompt": null
+    },
+    {
+      "shot_id": "02",
+      "status": "planned",
+      "reuse_keyframe": null,
+      "prompt": "Maintaining the exact same ginger tabby cat actor, black velvet tuxedo, satin bow tie, lighting, and modern awards show stage backdrop with glowing vertical golden LED light panels: medium close-up chest-up shot leaning slightly toward the dual gooseneck microphones with an emotional squint and proud lifted chin. Gold Oscar statuette held firmly in left paw near chest. Strictly one cat only, no other animals or people in frame. No subtitles, no on-screen text, no captions."
+    },
+    {
+      "shot_id": "03",
+      "status": "generated",
+      "reuse_keyframe": null,
+      "reference_image": "KF_ANCHOR_V2",
+      "prompt": "Maintaining the exact same ginger tabby cat actor, black velvet tuxedo, satin bow tie, lighting, and modern awards show stage backdrop with glowing vertical golden LED light panels: tight close-up on the cat's face and shoulders looking directly into the camera with a proud, slightly smug smirk and confident golden-amber eyes. The top of the gleaming gold Oscar statuette is slightly visible near the lower-left edge of the frame. Soft golden spotlight illuminating his whiskers and fur, shallow depth of field. Strictly one cat only, no other animals or people in frame. No subtitles, no on-screen text, no captions."
+    },
+    {
+      "shot_id": "04",
+      "status": "generated",
+      "reuse_keyframe": "KF_ANCHOR_V2",
+      "prompt": null
+    }
+  ]
+}
